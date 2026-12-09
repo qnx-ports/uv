@@ -299,7 +299,7 @@ dependencies = [
  "astral-reqwest-middleware",
  "async-trait",
  "futures",
- "getrandom 0.2.16",
+ "getrandom 0.2.17",
  "http",
  "hyper",
  "reqwest",
@@ -736,8 +736,7 @@ dependencies = [
 [[package]]
 name = "cap-primitives"
 version = "4.0.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8b5f74729fd2f44701d1a8eb47e906cdb3ccd9ec0f02baad85a744b791940b18"
+source = "git+https://github.com/qnx-ports/cap-std.git?branch=qnx-4.0.3#64ce497105a336f72965a10f930ddd22d0fadfa2"
 dependencies = [
  "ambient-authority",
  "fs-set-times",
@@ -804,9 +803,8 @@ dependencies = [
 
 [[package]]
 name = "cc"
-version = "1.2.57"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7a0dd1ca384932ff3641c8718a02769f1698e7563dc6974ffd03346116310423"
+version = "1.2.62"
+source = "git+https://github.com/qnx-ports/cc-rs?branch=qnx-1.2.62#c39bf6d8d75923dbc2f817b17fd495665a17fc28"
 dependencies = [
  "find-msvc-tools",
  "jobserver",
@@ -822,9 +820,9 @@ checksum = "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
 
 [[package]]
 name = "cfg_aliases"
-version = "0.2.1"
+version = "0.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "613afe47fcd5fac7ccf1db93babcb082c5994d996f20b8b159f2ad1658eb5724"
+checksum = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
 
 [[package]]
 name = "chacha20"
@@ -971,7 +969,7 @@ dependencies = [
  "colored",
  "getrandom 0.4.3",
  "glob",
- "nix 0.31.3",
+ "nix 0.31.4",
  "serde",
  "serde_json",
  "statrs",
@@ -1111,7 +1109,7 @@ version = "0.1.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f9d839f2a20b0aee515dc581a6172f2321f96cab76c1a38a4c584a194955390e"
 dependencies = [
- "getrandom 0.2.16",
+ "getrandom 0.2.17",
  "once_cell",
  "tiny-keccak",
 ]
@@ -1268,11 +1266,10 @@ dependencies = [
 [[package]]
 name = "ctrlc"
 version = "3.5.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e0b1fab2ae45819af2d0731d60f2afe17227ebb1a1538a236da84c93e9a60162"
+source = "git+https://github.com/qnx-ports/rust-ctrlc.git?branch=qnx-3.5.2#9efae1a4e166726a78a06a8172cacbc7db455929"
 dependencies = [
  "dispatch2",
- "nix 0.31.3",
+ "nix 0.31.4",
  "windows-sys 0.61.2",
 ]
 
@@ -1612,12 +1609,11 @@ checksum = "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f"
 
 [[package]]
 name = "errno"
-version = "0.3.14"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "39cab71617ae0d63f51a36d69f866391735b51691dbda63cf6f96d042b63efeb"
+version = "0.3.13"
+source = "git+https://github.com/qnx-ports/rust-errno.git?branch=qnx-0.3.13#e98ab373ecbf3a48ce372f1eb3c3897a9af650a3"
 dependencies = [
  "libc",
- "windows-sys 0.61.2",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -1678,8 +1674,7 @@ dependencies = [
 [[package]]
 name = "filetime"
 version = "0.2.29"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5c287a33c7f0a620c38e641e7f60827713987b3c0f26e8ddc9462cc69cf75759"
+source = "git+https://github.com/qnx-ports/filetime.git?branch=qnx-0.2.29#8a0d020ae97e9f988bf235fe0455cbd8405cc46e"
 dependencies = [
  "cfg-if",
  "libc",
@@ -1688,8 +1683,7 @@ dependencies = [
 [[package]]
 name = "find-msvc-tools"
 version = "0.1.9"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
+source = "git+https://github.com/qnx-ports/cc-rs?branch=qnx-1.2.62#c39bf6d8d75923dbc2f817b17fd495665a17fc28"
 
 [[package]]
 name = "fixedbitset"
@@ -1911,9 +1905,8 @@ dependencies = [
 
 [[package]]
 name = "getrandom"
-version = "0.2.16"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "335ff9f135e4384c8150d6f27c6daed433577f86b4750418338c01a1a2528592"
+version = "0.2.17"
+source = "git+https://github.com/qnx-ports/getrandom-rs.git?branch=qnx-0.2.17#c7bbedb96c3080210fc5a5ae7634dce39bce65c6"
 dependencies = [
  "cfg-if",
  "js-sys",
@@ -1925,8 +1918,7 @@ dependencies = [
 [[package]]
 name = "getrandom"
 version = "0.4.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099"
+source = "git+https://github.com/qnx-ports/getrandom-rs.git?branch=qnx-0.4.3#6b863445c8880fc0cac1193bb88d0d051afa8fd4"
 dependencies = [
  "cfg-if",
  "js-sys",
@@ -2653,9 +2645,8 @@ dependencies = [
 
 [[package]]
 name = "libc"
-version = "0.2.191"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+version = "0.2.190"
+source = "git+https://github.com/qnx-ports/libc-rs?branch=qnx-0.2.190#0a64510a034d7e91e7fa53deb27d198b10844078"
 
 [[package]]
 name = "libm"
@@ -2762,9 +2753,8 @@ checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
 
 [[package]]
 name = "memmap2"
-version = "0.9.10"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "714098028fe011992e1c3962653c96b2d578c4b4bce9036e15ff220319b1e0e3"
+version = "0.9.12"
+source = "git+https://github.com/qnx-ports/memmap2-rs.git?branch=qnx-v0.9.12#f70e76235c699d23361d4b83fa244e55935343da"
 dependencies = [
  "libc",
 ]
@@ -2853,9 +2843,8 @@ dependencies = [
 
 [[package]]
 name = "mio"
-version = "1.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "50b7e5b27aa02a74bac8c3f23f448f8d87ff11f92d3aac1a6ed369ee08cc56c1"
+version = "1.2.4"
+source = "git+https://github.com/qnx-ports/mio.git?branch=qnx-v1.2.4#536a247a22428c19ed69eb9a4dd511e26e41b681"
 dependencies = [
  "libc",
  "wasi",
@@ -2904,8 +2893,7 @@ dependencies = [
 [[package]]
 name = "nix"
 version = "0.30.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "74523f3a35e05aba87a1d978330aef40f67b0304ac79c1c00b294c9830543db6"
+source = "git+https://github.com/qnx-ports/nix.git?branch=qnx-0.30.1#2c5aa8e1c9e8c12e2b77dbc891f80323d4a16d2e"
 dependencies = [
  "bitflags 2.13.2",
  "cfg-if",
@@ -2915,9 +2903,8 @@ dependencies = [
 
 [[package]]
 name = "nix"
-version = "0.31.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cf20d2fde8ff38632c426f1165ed7436270b44f199fc55284c38276f9db47c3d"
+version = "0.31.4"
+source = "git+https://github.com/qnx-ports/nix.git?branch=qnx-0.31.4#88e8926f38eb9a5e927ad3ab6bca630c77ca9603"
 dependencies = [
  "bitflags 2.13.2",
  "cfg-if",
@@ -3691,7 +3678,7 @@ version = "0.6.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ec0be4795e2f6a28069bec0b5ff3e2ac9bafc99e6a9a7dc3547996c5c816922c"
 dependencies = [
- "getrandom 0.2.16",
+ "getrandom 0.2.17",
 ]
 
 [[package]]
@@ -3770,7 +3757,7 @@ version = "0.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a4e608c6638b9c18977b00b475ac1f28d14e84b27d8d42f70e0bf1e3dec127ac"
 dependencies = [
- "getrandom 0.2.16",
+ "getrandom 0.2.17",
  "libredox",
  "thiserror",
 ]
@@ -4082,7 +4069,7 @@ checksum = "a4689e6c2294d81e88dc6261c768b63bc4fcdb852be6d1352498b114f61383b7"
 dependencies = [
  "cc",
  "cfg-if",
- "getrandom 0.2.16",
+ "getrandom 0.2.17",
  "libc",
  "untrusted 0.9.0",
  "windows-sys 0.52.0",
@@ -4210,9 +4197,8 @@ dependencies = [
 
 [[package]]
 name = "rustix"
-version = "1.1.6"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e5e76742e5294153d4dde1207dbec5bdd81eef6fabdc0d2118babadabfd858aa"
+version = "1.1.5"
+source = "git+https://github.com/qnx-ports/rustix.git?branch=qnx-1.1.5#1f31fbbe8b6f7fc9791768a27e91e0472c5bd17e"
 dependencies = [
  "bitflags 2.13.2",
  "errno",
@@ -4434,7 +4420,7 @@ dependencies = [
  "cbc",
  "futures-util",
  "generic-array",
- "getrandom 0.2.16",
+ "getrandom 0.2.17",
  "hkdf",
  "num",
  "once_cell",
@@ -4643,8 +4629,7 @@ checksum = "0fda2ff0d084019ba4d7c6f371c95d8fd75ce3524c3cb8fb653a3023f6323e64"
 [[package]]
 name = "signal-hook-registry"
 version = "1.4.8"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c4db69cba1110affc0e9f7bcd48bbf87b3f4fc7c61fc9155afd4c469eb3d6c1b"
+source = "git+https://github.com/qnx-ports/signal-hook.git?branch=qnx-registry-v1.4.8#98502874241c6645fb67f585d3f65cde0972878d"
 dependencies = [
  "errno",
  "libc",
@@ -4751,9 +4736,8 @@ checksum = "b7c388c1b5e93756d0c740965c41e8822f866621d41acbdf6336a6a168f8840c"
 
 [[package]]
 name = "socket2"
-version = "0.6.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3a766e1110788c36f4fa1c2b71b387a7815aa65f88ce0229841826633d93723e"
+version = "0.6.5"
+source = "git+https://github.com/qnx-ports/socket2-rs.git?branch=qnx-0.6.5#d63220be5ef0e4633f2f5a9246ba4d29f70d8337"
 dependencies = [
  "libc",
  "windows-sys 0.61.2",
@@ -4940,8 +4924,7 @@ dependencies = [
 [[package]]
 name = "target-lexicon"
 version = "0.13.5"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "adb6935a6f5c20170eeceb1a3835a49e12e19d792f6dd344ccc76a985ca5a6ca"
+source = "git+https://github.com/qnx-ports/target-lexicon.git?branch=qnx-0.13.5#c187b2988dde31b3aad13985f482335f6f4f8968"
 
 [[package]]
 name = "temp-env"
@@ -5209,8 +5192,7 @@ checksum = "1f3ccbac311fea05f86f61904b462b55fb3df8837a366dfc601a0161d0532f20"
 [[package]]
 name = "tokio"
 version = "1.54.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3"
+source = "git+https://github.com/qnx-ports/tokio.git?branch=qnx-1.54.1#14c55a1ee8c2e6f44b370206a61e3656cd18124e"
 dependencies = [
  "bytes",
  "libc",
@@ -6294,7 +6276,7 @@ dependencies = [
  "either",
  "fs-err",
  "indicatif",
- "nix 0.31.3",
+ "nix 0.31.4",
  "owo-colors",
  "rustc-hash",
  "thiserror",
@@ -7963,7 +7945,7 @@ version = "0.0.105"
 dependencies = [
  "anyhow",
  "fs-err",
- "nix 0.31.3",
+ "nix 0.31.4",
  "same-file",
  "temp-env",
  "tempfile",
@@ -8237,7 +8219,7 @@ dependencies = [
 name = "uv-unix"
 version = "0.0.105"
 dependencies = [
- "nix 0.31.3",
+ "nix 0.31.4",
  "thiserror",
 ]
 

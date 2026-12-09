@@ -217,7 +217,7 @@ libc = { version = "0.2.0", default-features = false, features = ["std"] }
 linux-raw-sys = { version = "0.12.1", default-features = false, features = ["ioctl"] }
 md-5 = { version = "0.11.0", default-features = false }
 memchr = { version = "2.7.4", default-features = false, features = ["std"] }
-nix = { version = "0.31.2", default-features = false, features = ["resource", "signal"] }
+nix = { version = "0.31.4", default-features = false, features = ["resource", "signal"] }
 owo-colors = { version = "4.1.0", default-features = false }
 papaya = { version = "0.2.5", default-features = false }
 path-slash = { version = "0.2.1", default-features = false }
@@ -565,3 +565,22 @@ codegen-units = 1
 # The profile that 'cargo dist' will build with.
 [profile.dist]
 inherits = "release"
+
+[patch.crates-io]
+libc = { git = "https://github.com/qnx-ports/libc-rs", branch = "qnx-0.2.190" }
+cc = { git = "https://github.com/qnx-ports/cc-rs", branch = "qnx-1.2.62" }
+signal-hook-registry = { git = "https://github.com/qnx-ports/signal-hook.git", branch = "qnx-registry-v1.4.8" }
+getrandom = { git = "https://github.com/qnx-ports/getrandom-rs.git", branch = "qnx-0.4.3" }
+getrandom02 = { package = "getrandom", git = "https://github.com/qnx-ports/getrandom-rs.git", branch = "qnx-0.2.17" }
+target-lexicon = { git = "https://github.com/qnx-ports/target-lexicon.git", branch = "qnx-0.13.5" }
+memmap2 = { git = "https://github.com/qnx-ports/memmap2-rs.git", branch = "qnx-v0.9.12" }
+filetime = { git = "https://github.com/qnx-ports/filetime.git", branch = "qnx-0.2.29" }
+errno = { git = "https://github.com/qnx-ports/rust-errno.git", branch = "qnx-0.3.13" }
+mio = { git = "https://github.com/qnx-ports/mio.git", branch = "qnx-v1.2.4" }
+tokio = { git = "https://github.com/qnx-ports/tokio.git", branch = "qnx-1.54.1" }
+socket2 = { git = "https://github.com/qnx-ports/socket2-rs.git", branch = "qnx-0.6.5" }
+cap-primitives = { git = "https://github.com/qnx-ports/cap-std.git", branch = "qnx-4.0.3" }
+rustix = { git = "https://github.com/qnx-ports/rustix.git", branch = "qnx-1.1.5" }
+nix = { git = "https://github.com/qnx-ports/nix.git", branch = "qnx-0.31.4" }
+nix02 = { package = "nix", git = "https://github.com/qnx-ports/nix.git", branch = "qnx-0.30.1" }
+ctrlc = { git = "https://github.com/qnx-ports/rust-ctrlc.git", branch = "qnx-3.5.2" }
